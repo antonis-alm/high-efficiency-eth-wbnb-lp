@@ -1,0 +1,38 @@
+{
+  "chain": "bsc",
+  "protocol": "uniswap_v3",
+  "pool_address": "0x0f338Ec12d3f7C3D77A4B9fcC1f95F3FB6AD0EA6",
+  "token0_symbol": "ETH",
+  "token0_address": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+  "token1_symbol": "WBNB",
+  "token1_address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+  "fee_tier_units": 500,
+  "portfolio_pct": "0.025",
+  "max_exposure_pct": "0.05",
+  "max_position_usd": "10000",
+  "min_position_usd": "50",
+  "range_width_pct": "0.10",
+  "max_slippage_bps": 50,
+  "stop_loss_pct": "-0.15",
+  "take_profit_pcts": ["0.20", "0.50"],
+  "time_horizon_hours": 168,
+  "force_action": "",
+  "token_funding": [
+    {
+      "symbol": "ETH",
+      "address": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+      "amount": "1000",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "WBNB",
+      "address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+      "amount": "1000",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "0x2170ed0880ac9a755fd29b2688956bd959f933f8": 10,
+    "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c": 100
+  }
+}
